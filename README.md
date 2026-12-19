@@ -16,7 +16,6 @@ Previously **AI Intern (Backend & Healthcare Systems)** at **Infosys** *(Jul –
 | **[Prajna](https://github.com/chirag-panjabi/prajna)** | Diagnosis-first hybrid RAG over 2,600+ insight units. **95.8% Top-3**, **0.91 MRR**, ~80% lower latency via context caching. | Python, Gemini, BM25, Sentence Transformers |
 | **[AI Technical Interviewer](https://github.com/chirag-panjabi/ai-interviewer-python)** · [live](https://ai-interviewer-eta-tan.vercel.app) · [TS](https://github.com/chirag-panjabi/ai-interviewer) | Full-duplex voice interviewer grounded in GitHub repos. **<300 ms** latency, **<50 ms** barge-in, **40+** prompt-injection tests. | FastAPI, WebSockets, Gemini Live, Docker, SQLite |
 | **[Council of Minds](https://github.com/chirag-panjabi/council-of-minds)** · [live](https://council-of-minds-one.vercel.app) | Local-first, BYOK multi-persona AI workspace keeping chats and keys solely in the browser. | TypeScript, Next.js 14, IndexedDB |
-| **[open-web-skills](https://github.com/chirag-panjabi/open-web-skills)** | 9 zero-dependency, security-hardened web research skills for coding agents (audited from 141 skills). | TypeScript, Agent Skills |
 
 #### What I work with
 
